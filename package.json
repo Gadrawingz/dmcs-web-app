@@ -1,0 +1,40 @@
+{
+  "name": "dmcs-web-app",
+  "version": "1.0.0",
+  "description": "A digital platform streamlining marriage services for Rwanda's administrative and religious institutions.",
+  "keywords": [
+    "web",
+    "application",
+    "web-based",
+    "system",
+    "civil",
+    "marriage",
+    "religious",
+    "marriage",
+    "marriage",
+    "registration",
+    "church",
+    "management",
+    "information",
+    "system",
+    "matrimonial",
+    "law",
+    "digital",
+    "platform"
+  ],
+  "homepage": "https://github.com/Gadrawingz/dmcs-web-app#readme",
+  "bugs": {
+    "url": "https://github.com/Gadrawingz/dmcs-web-app/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Gadrawingz/dmcs-web-app.git"
+  },
+  "license": "ISC",
+  "author": "Gad Iradufasha",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
